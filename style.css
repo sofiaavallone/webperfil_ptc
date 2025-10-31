@@ -1,0 +1,67 @@
+html {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #FAFAF6;
+}
+
+.foto_perfil {
+    height: 330px;
+    /* Enquadrando a foto */
+    display: block; 
+    margin: 0 auto;
+    aspect-ratio: 1/1; /* Corta a imagem */
+    object-fit: cover; /* Não deixa achatar */
+    border-radius: 50%; /* Arredonda */
+    border: 8px solid #E1C8C2; /* Borda da foto e transparência da cor */
+    box-shadow: 3px 3px 10px #00000050; /* Sombra */
+}
+
+nav {
+    font-family: "Poppins";
+    font-size: 20px;
+    display: flex;
+    gap: 20px;
+    padding-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #E0D7AC;
+    position: relative; 
+    padding-bottom: 3px; /* Afastar um pouquinho a linha do texto */
+}
+
+nav a::after { /* Sublinhado com animação */
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%; /* Inicialmente não aparece, só no hover */
+    height: 1.5px;
+    background-color: #E0D7AC;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+h1 {
+    font-family: "Poppins";
+    color: #E4D3E4;
+    text-align: center; /* Coloca no centro horizontal da página */
+}
+
+p {
+    font-family: "Poppins";
+    text-align: justify;
+}
+
+.dump {
+    height: 400px;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+  
+  
+/* Off-white: #FAFAF6  Rosa: #E4D3E4  Laranja: #E1C8C2 Verde: #E0D7AC

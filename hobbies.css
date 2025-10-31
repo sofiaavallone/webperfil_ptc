@@ -1,0 +1,127 @@
+html {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: #FAFAF6;
+    scroll-behavior: smooth; /* A forma como a página irá rolar ao navegar nela mesma */
+}
+
+nav {
+    font-family: "Poppins";
+    font-size: 20px;
+    display: flex;
+    gap: 20px;
+    padding-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #E0D7AC;
+    position: relative; 
+    padding-bottom: 3px; /* Afastar um pouquinho a linha do texto */
+}
+
+nav a::after { /* Sublinhado com animação */
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%; /* Inicialmente não aparece, só no hover */
+    height: 1.5px;
+    background-color: #E0D7AC;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+.botao {
+    font-family: "Poppins";
+    text-decoration: none;
+    background-color: #E1C8C2;
+    border: 3px solid #E1C8C2;
+    border-radius: 100px;
+    color: #000000;
+    font-size: 30px;
+    padding: 5px 40px; /* Altura e largura do back-ground */
+}
+
+.botoes {
+    text-align: center;
+}
+
+.botoes a {
+    margin: 0 15px; /* Separando os botões */
+}
+
+.botao:hover {
+    background-color: #FAFAF6;
+}
+
+.icones {
+    display: flex;
+    gap: 60px;
+    font-size: 150px;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+h1 {
+    font-family: "Poppins";
+    color: #E4D3E4;
+    font-size: 25px;
+}
+
+h3 {
+    font-size: 30px;
+    background-color: #E0D7AC;
+    padding: 5px 10px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.poster {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+#filmes h1,
+#filmes img,
+#filmes h3 {
+    margin: 15px 0;
+}
+
+#filmes {
+    margin-top: 200px; 
+}
+
+.capa {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+#livros h1,
+#livros img {
+    margin: 15px 0;
+}
+
+#livros {
+    margin-top: 200px; 
+}
+
+.codigo {
+    width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+#musicas {
+    margin-top: 200px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Off-white: #FAFAF6  Rosa: #E4D3E4  Laranja: #E1C8C2 Verde: #E0D7AC
